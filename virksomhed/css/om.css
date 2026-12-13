@@ -1,0 +1,10 @@
+main {
+  max-width: 1000px;
+  margin-inline: auto;
+  background-color: #f8f6f1;
+}
+
+p {
+  line-height: 2;
+  font-family: "roboto";
+}
