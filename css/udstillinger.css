@@ -15,7 +15,7 @@
     flex-direction: column;
     background-color: #f4f4f2;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    height: 100vh;
+    /* height: 100vh; */
     overflow: hidden; /* Forhindrer lodret scroll på hele siden */
   }
 
@@ -92,7 +92,7 @@
     padding: 40px 200px 40px 60px;
     overflow-x: auto; /* Aktiverer sidelæns scroll */
     overflow-y: hidden;
-    align-items: center;
+    /* align-items: center; */
   }
 
   .project-card {
@@ -127,15 +127,20 @@
 
   /* 1. kort (Øverst til venstre) */
   .project-card:nth-child(6n + 1) {
-    transform: translateY(-20px);
+    margin-left: 80px;
+    transform: translateY(0px);
   }
   .project-card:nth-child(6n + 1) .image-box {
     height: 180px;
   }
 
+  .project-card:first-child {
+    margin-left: 0;
+  }
+
   /* 2. kort (Nederst til venstre - forskudt mod højre) */
   .project-card:nth-child(6n + 2) {
-    margin-left: 60px;
+    margin-left: 100px;
     transform: translateY(10px);
   }
   .project-card:nth-child(6n + 2) .image-box {
@@ -144,7 +149,7 @@
 
   /* 3. kort (Øverst i midten - skubbet lidt ned) */
   .project-card:nth-child(6n + 3) {
-    margin-left: 30px;
+    margin-left: 60px;
     transform: translateY(35px);
   }
   .project-card:nth-child(6n + 3) .image-box {
