@@ -15,7 +15,6 @@
     flex-direction: column;
     background-color: #f4f4f2;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    /* height: 100vh; */
     overflow: hidden; /* Forhindrer lodret scroll på hele siden */
   }
 
@@ -55,28 +54,6 @@
     z-index: 1;
   }
 
-  /* 12-kolonne grid til asymmetrisk placering 
-  .horizontal-scroll-container {
-    position: relative;
-    z-index: 2;
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    gap: 24px;
-    max-width: 1440px;
-    margin: 0 auto;
-    padding-left: 24px;
-  }*/
-
-  /*.horizontal-scroll-container {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    overflow-y: hidden;
-    width: 100%;
-    gap: 20px;
-  }*/
-
   /* Selve scroll-containeren */
   .horizontal-scroll-container {
     position: relative;
@@ -92,7 +69,6 @@
     padding: 40px 200px 40px 60px;
     overflow-x: auto; /* Aktiverer sidelæns scroll */
     overflow-y: hidden;
-    /* align-items: center; */
   }
 
   .project-card {
