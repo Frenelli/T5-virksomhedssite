@@ -5,15 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
     <link rel="icon" type="image/x-icon" href="img/favicon-cirkel.PNG" />
-    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/isa_generel.css" />
     <link rel="stylesheet" href="css/kunstvaerker.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="javascript.js" defer></script>
     <title>Kunstværker</title>
   </head>
   <body>
     <header class="site-header">
-      <img class="site-logo" src="./img/logo_0000.webp" alt="" />
+      <a href="index.html">
+        <img class="site-logo" src="./img/logo_0000.webp" alt="" />
+      </a>
       <div>
         <nav class="site-nav">
           <ul class="menu">
@@ -28,23 +31,98 @@
       </div>
     </header>
     <main>
-      <h1>OVERSKRIFT</h1>
+      <section class="kunstvaerker">
+        <div>
+          <h1>KUNSTVÆRKER</h1>
+          <p>
+            Velkommen til mit udvalg af kunstværker. Her finder du en begrænset samling af de forskellige kunstværker. Hvis du ser noget du kan lide eller ønsker et bestilt kunstværk, så kontakt mig. Jeg skaber modige, smukke og fængslende
+            kompositioner, der inspirerer og engagerer.
+          </p>
+        </div>
+        <img src="img/kunst/billede1.png" alt="Kunstværk 1" class="kunstværk" />
+      </section>
+      <section class="kunst_galleri">
+        <button class="kunst_knap">
+          <img src="img/kunst/G1.png" alt="Kunstværk 1" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G2.png" alt="Kunstværk 2" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G3.png" alt="Kunstværk 3" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G4.png" alt="Kunstværk 4" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G5.png" alt="Kunstværk 5" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G6.png" alt="Kunstværk 6" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G7.png" alt="Kunstværk 7" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G12.png" alt="Kunstværk 12" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G8.png" alt="Kunstværk 8" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G9.png" alt="Kunstværk 9" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G10.png" alt="Kunstværk 10" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G11.png" alt="Kunstværk 11" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G13.png" alt="Kunstværk 13" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G14.png" alt="Kunstværk 14" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G15.png" alt="Kunstværk 15" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G16.png" alt="Kunstværk 16" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G17.png" alt="Kunstværk 17" />
+        </button>
+        <button class="kunst_knap">
+          <img src="img/kunst/G18.png" alt="Kunstværk 18" />
+        </button>
+      </section>
+
+      <div id="kunst_popover" popover>
+        <button class="luk_knap" popovertarget="kunst_popover" popovertargetaction="hide" aria-label="Luk billede">&times;</button>
+
+        <img id="popover_billede" alt="" />
+      </div>
     </main>
     <footer class="site-footer">
-      <div>
+      <img src="img/pink-flower.png" class="footer-flower pink-flower" alt="" />
+
+      <div class="footer-kontakt">
         <h3>Kontakt</h3>
         <p>Telefon: 26 19 09 16 <br />Mail: contact@signekejlbo.dk</p>
       </div>
-      <div>
+      <div class="footer-adresse">
         <h3>Adresse</h3>
         <p>Ny Carlsberg Vej 37, <br />1760 København, Danmark</p>
         <p>© 2026 by Signe Kejlbo.</p>
       </div>
-      <div>
+      <div class="footer-social">
         <h3>Sociale medier</h3>
         <p>Instagram</p>
         <p>Pinterest</p>
       </div>
+
+      <img src="img/purple-flower.png" class="footer-flower purple-flower" alt="" />
     </footer>
   </body>
 </html>

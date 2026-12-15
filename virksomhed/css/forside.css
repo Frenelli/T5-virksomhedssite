@@ -1,0 +1,152 @@
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 3rem;
+    align-items: center;
+    padding: 5rem 6%;
+    background-color: #B4B5A9;
+
+    h1 {
+        font-family: Kanit, sans-serif;
+        font-size: clamp(2rem, 6.5vw, 150px);
+        font-weight: 900;
+        letter-spacing: -0.04em;
+        text-align: center;
+        line-height: 0.85;
+        margin: 0;
+        color: #292923;
+    }
+
+    h1 span {
+        display: block;
+        white-space: nowrap;
+    }
+
+    video {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 10px;
+    }
+}
+
+.velkommen {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 3rem 2rem;
+
+    max-width: 1400px;
+    margin: 0 auto;
+
+    h2 {
+        font-family: kanit, sans-serif;
+        font-size: 50px;
+        font-weight: 100;
+        margin-bottom: 1rem;
+        line-height: 0.8;
+        align-items: center;
+        color: var(--color-dark);
+    }
+
+    p {
+        font-family: kanit, sans-serif;
+        font-size: 20px;
+        font-weight: 100;
+        line-height: 2;
+        color: var(--color-dark);
+    }
+
+    img {
+        display: block;
+        width: 80%;
+        height: auto;
+        justify-self: end;
+    }
+
+    .læs_mere_knap {
+        background-color: var(--color-cream);
+        border: none;
+        padding: 0.5rem 2rem;
+        font-family: kanit, sans-serif;
+        font-size: 20px;
+        font-weight: 400; 
+        text-transform: uppercase;
+        transition: background-color 0.3s ease-in-out;
+        border-radius: 5px;
+        border: solid 3px var(--color-pink);
+
+        a {
+            text-decoration: none;
+            color: var(--color-pink);
+        }
+
+        &:hover {
+            background-color: var(--color-green);
+        }
+    }
+}
+
+.links {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 3rem 2rem;
+    background-color: var(--color-blue);
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    h3 {
+        font-family: kanit, sans-serif;
+        font-size: 40px;
+        font-weight: 100;
+        margin-bottom: 1rem;
+        color: var(--color-green);
+    }
+
+    a {
+        text-align: center;
+        background-color: var(--color-cream);
+        padding: 1rem;
+        text-decoration: none;
+
+        &:hover {
+            background-color: var(--color-pink);
+            transition: ease-in-out 0.3s;
+            
+            h3 {
+                color: var(--color-blue);
+            }
+        }
+    }
+
+
+}
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+
+        h1 {
+            font-size: 100px;
+        }
+    }
+
+    .velkommen {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        h2 {
+            font-size: 40px;
+        }
+    }
+
+    .links {
+        grid-template-columns: 1fr 1fr;
+    }
+}
