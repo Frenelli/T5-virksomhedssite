@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
     <link rel="icon" type="image/x-icon" href="img/favicon-cirkel.PNG" />
-    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/isa_generel.css" />
     <link rel="stylesheet" href="css/forside.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,7 +13,9 @@
   </head>
   <body>
     <header class="site-header">
-      <img class="site-logo" src="./img/logo_0000.webp" alt="" />
+      <a href="index.html">
+        <img class="site-logo" src="./img/logo_0000.webp" alt="" />
+      </a>
       <div>
         <nav class="site-nav">
           <ul class="menu">
@@ -28,9 +30,58 @@
       </div>
     </header>
     <main>
-      <h1>OVERSKRIFT</h1>
+      <section class="hero">
+        <div>
+          <h1>
+            <span>THE WORLD</span>
+            <span>DESERVES</span>
+            <span>FLOWERS</span>
+          </h1>
+        </div>
+        <video autoplay muted loop class="hero-video">
+          <source src="img/forside/forsideVideo.mp4" type="video/mp4" />
+          Din browser understøtter ikke videoafspilning.
+        </video>
+      </section>
+      <section class="velkommen">
+        <div>
+          <h2>VELKOMMEN TIL MIT <br />BLOMSTERUNIVERS</h2>
+          <p>
+            Jeg hedder Signe Kejlbo og jeg er en kunstner, der arbejder fra mit atelier i Vesterbro, København. skaber jeg forskellige former for kunst, herunder malerier, sætdesign, store blomsterudklædninger og udstillinger. Jeg inviterer dig til
+            at udforske mit kreative univers og opdage skønheden i mine værker.
+          </p>
+          <button class="læs_mere_knap">
+            <a href="om.html">Læs mere</a>
+          </button>
+        </div>
+        <div>
+          <img src="img/forside/blomsterfestival.jpg" alt="Signe Kejlbo" class="blomsterunivers" />
+        </div>
+      </section>
+      <section class="links">
+        <a href="kunstvaerker.html" class="L_Kunstværker">
+          <img src="img/forside/L1.png" alt="Link 1" />
+          <h3>KUNSTVÆRKER</h3>
+        </a>
+
+        <a href="udstillinger.html" class="L_Udstillinger">
+          <img src="img/forside/L2.png" alt="Link 2" />
+          <h3>UDSTILLINGER</h3>
+        </a>
+
+        <a href="om.html" class="L_Om">
+          <img src="img/forside/L3.png" alt="Link 3" />
+          <h3>OM</h3>
+        </a>
+
+        <a href="shop.html" class="L_Shop">
+          <img src="img/forside/L4.png" alt="Link 4" />
+          <h3>SHOP</h3>
+        </a>
+      </section>
     </main>
     <footer class="site-footer">
+      <img src="img/pink-flower.png" class="footer-flower pink-flower" alt="" />
       <div>
         <h3>Kontakt</h3>
         <p>Telefon: 26 19 09 16 <br />Mail: contact@signekejlbo.dk</p>
@@ -38,13 +89,14 @@
       <div>
         <h3>Adresse</h3>
         <p>Ny Carlsberg Vej 37, <br />1760 København, Danmark</p>
-        <p>© 2026 by Signe Kejlbo.</p>
       </div>
       <div>
         <h3>Sociale medier</h3>
         <p>Instagram</p>
         <p>Pinterest</p>
       </div>
+      <img src="img/purple-flower.png" class="footer-flower purple-flower" alt="" />
+      <p class="copyright">© 2026 by Signe Kejlbo.</p>
     </footer>
   </body>
 </html>
