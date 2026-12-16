@@ -16,6 +16,16 @@ video {
 } */
 
 /* GENERELT */
+@font-face {
+  font-family: "Kanit";
+  src: url("fonts/Kanit-Thin.ttf");
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url("fonts/Roboto-Regular.ttf");
+}
+
 main {
   max-width: 1000px;
   margin-inline: auto;
@@ -68,10 +78,11 @@ main {
   margin-bottom: 5px;
   font-size: 36px;
   letter-spacing: 1px;
+  font-family: "Kanit", sans-serif;
 }
 
 .om-mig img {
-  width: 100%;
+  width: 90%;
   height: auto;
   object-fit: cover;
 }
@@ -101,9 +112,10 @@ main {
 }
 
 .om-atelieret img {
-  width: 100%;
+  width: 80%;
   height: auto;
   object-fit: cover;
+  transform: rotate(270deg);
 }
 
 .om-atelieret h1 {
@@ -121,4 +133,5 @@ main {
 
 p {
   line-height: 1.8;
+  font-family: Roboto, sans-serif;
 }
