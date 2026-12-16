@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f4f4f2; /* Lys råhvid baggrund */
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #222;
+  overflow-x: hidden;
+}
+
+.gallery-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 0 80px 0;
+}
+
+/* Det brede mørkegrå/blå bånd på tværs */
+.center-band {
+  position: absolute;
+  top: 28%;
+  left: 0;
+  width: 100%;
+  height: 36%;
+  background-color: #46535e;
+  z-index: 1;
+}
+
+/* 12-kolonne grid til asymmetrisk placering */
+.gallery-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: 24px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.image-box {
+  overflow: hidden;
+  background-color: #ddd;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .image-box img {
+  transform: scale(1.04);
+}
+
+/* Tekst over og under billeder */
+.meta-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.top-meta {
+  margin-bottom: 8px;
+}
+
+.bottom-meta {
+  margin-top: 10px;
+}
+
+/* --- Specifik placering af hvert element (Desktop) --- */
+
+.item-top-left {
+  grid-column: 1 / 5;
+  margin-top: 0;
+}
+.item-top-left .image-box {
+  height: 260px;
+}
+
+.item-top-center {
+  grid-column: 6 / 10;
+  margin-top: 90px;
+}
+.item-top-center .image-box {
+  height: 210px;
+}
+
+.item-top-right {
+  grid-column: 10 / 13;
+  margin-top: 30px;
+  margin-right: -24px; /* Går helt ud til højre kant */
+}
+.item-top-right .image-box {
+  height: 280px;
+}
+
+.item-bottom-left {
+  grid-column: 2 / 7;
+  margin-top: 30px;
+}
+.item-bottom-left .image-box {
+  height: 340px;
+}
+
+.item-bottom-center {
+  grid-column: 7 / 11;
+  margin-top: 90px;
+}
+.item-bottom-center .image-box {
+  height: 270px;
+}
+
+.item-bottom-right {
+  grid-column: 11 / 13;
+  margin-top: 50px;
+  margin-right: -24px; /* Går helt ud til højre kant */
+}
+.item-bottom-right .image-box {
+  height: 210px;
+}
+
+/* --- Lightbox styling --- */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  inset: 0;
+  background: rgba(20, 25, 30, 0.9);
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 85%;
+  max-height: 80vh;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox p {
+  color: #fff;
+  margin-top: 16px;
+  font-size: 16px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+  color: #fff;
+  font-size: 36px;
+  cursor: pointer;
+}
+
+/* --- Responsivt design til mobil og tablet --- */
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    padding-right: 24px;
+  }
+  .project-card {
+    grid-column: 1 / -1 !important;
+    margin-top: 10px !important;
+    margin-right: 0 !important;
+  }
+  .center-band {
+    top: 20%;
+    height: 60%;
+  }
+}

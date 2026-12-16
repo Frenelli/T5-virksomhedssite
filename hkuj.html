@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Galleri</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="gallery-wrapper">
+      <!-- Det mørke baggrundsbånd i midten -->
+      <div class="center-band"></div>
+
+      <div class="gallery-grid">
+        <!-- 1. Øverst til venstre -->
+        <article class="project-card item-top-left" data-title="Helvedsblomsterne (2026)">
+          <div class="meta-text top-meta">
+            <span>Helvedsblomsterne</span>
+            <span>2026</span>
+          </div>
+          <div class="image-box">
+            <img src="https://unsplash.com" alt="Helvedsblomsterne" />
+          </div>
+        </article>
+
+        <!-- 2. Øverst i midten -->
+        <article class="project-card item-top-center" data-title="Udendørs installation">
+          <div class="image-box">
+            <img src="https://unsplash.com" alt="Installation i have" />
+          </div>
+        </article>
+
+        <!-- 3. Øverst til højre (skåret ved kanten) -->
+        <article class="project-card item-top-right" data-title="Signe Kejlbo - Vækster i Væksthuset">
+          <div class="image-box">
+            <img src="https://unsplash.com" alt="Signe Kejlbo skilt" />
+          </div>
+        </article>
+
+        <!-- 4. Nederst til venstre -->
+        <article class="project-card item-bottom-left" data-title="Under havet - Illum 2026">
+          <div class="image-box">
+            <img src="https://unsplash.com" alt="Under havet" />
+          </div>
+          <div class="meta-text bottom-meta">
+            <span>Under havet</span>
+            <span>Illum 2026</span>
+          </div>
+        </article>
+
+        <!-- 5. Nederst i midten -->
+        <article class="project-card item-bottom-center" data-title="Blomsterinstallation ved kuppel">
+          <div class="image-box">
+            <img src="https://unsplash.com" alt="Have og kuppel" />
+          </div>
+        </article>
+
+        <!-- 6. Nederst til højre (skåret ved kanten) -->
+        <article class="project-card item-bottom-right" data-title="Blå papirinstallation">
+          <div class="image-box">
+            <img src="https://unsplash.com" alt="Blå dekoration" />
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- Simpel Lightbox Modal til klik på billeder -->
+    <div id="lightbox" class="lightbox">
+      <span class="close-btn">&times;</span>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
