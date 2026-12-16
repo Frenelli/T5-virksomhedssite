@@ -9,10 +9,11 @@
     <link rel="stylesheet" href="css/udstillinger.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script src="javascript.js" defer></script>
     <title>Udstillinger</title>
   </head>
   <body>
-    <header class="site-header">
+    <header class="site-header fixed-header">
       <img class="site-logo" src="./img/logo_0000.webp" alt="" />
       <div>
         <nav class="site-nav">
@@ -28,9 +29,163 @@
       </div>
     </header>
     <main>
-      <h1>OVERSKRIFT</h1>
+      <div class="gallery-wrapper">
+        <div class="center-band"></div>
+
+        <div class="horizontal-scroll-container" id="scroll-container">
+          <article class="project-card">
+            <div class="billede-tekst">
+              <h3><span>Helvedsblomsterne</span></h3>
+              <h3><span>2026</span></h3>
+            </div>
+            <div class="image-box">
+              <a href="helvedsblomsterne.html"> <img src="img/udstillinger/helvedsblomsterne_2026.png" alt="Helvedsblomsterne" /> </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="image-box">
+              <img src="img/udstillinger/under_havet_illum_2025.png" alt="Under Havet" />
+            </div>
+            <div class="billede-tekst">
+              <h3><span>Under havet Illum</span></h3>
+              <h3><span>2025</span></h3>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="billede-tekst">
+              <h3><span>Havens juveler Tivoli</span></h3>
+              <h3><span>2025</span></h3>
+            </div>
+            <div class="image-box">
+              <img src="img/udstillinger/havens_juveler_tivoli_2025.png" alt="Havens Juveler" />
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="image-box">
+              <img src="img/udstillinger/herbarium_tivoli_2025.png" alt="Herbarium" />
+            </div>
+            <div class="billede-tekst">
+              <h3><span>Herbarium Tivoli</span></h3>
+              <h3><span>2025</span></h3>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="billede-tekst">
+              <h3><span>Lumiere Paris</span></h3>
+              <h3><span>2024</span></h3>
+            </div>
+            <div class="image-box">
+              <img src="img/udstillinger/lumiere_paris_2024.png" alt="" />
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="image-box">
+              <img src="img/udstillinger/tivoli_værksteder_i_vækst_2024.png" alt="" />
+            </div>
+            <div class="billede-tekst">
+              <h3><span>Værkster i vækst Tivoli</span></h3>
+              <h3><span>2024</span></h3>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="billede-tekst">
+              <h3><span>Rosenhaven</span></h3>
+              <h3><span>2024</span></h3>
+            </div>
+            <div class="image-box">
+              <img src="img/udstillinger/rosenhaven_2024.png" alt="" />
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="image-box">
+              <img src="img/udstillinger/smukfest_2024.png" alt="" />
+            </div>
+            <div class="billede-tekst">
+              <h3><span>Smukfest</span></h3>
+              <h3><span>2024</span></h3>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="billede-tekst">
+              <h3><span>Kolding storcenter</span></h3>
+              <h3><span>2024</span></h3>
+            </div>
+            <div class="image-box">
+              <img src="img/udstillinger/kolding_storcenter_2024.png" alt="" />
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="image-box">
+              <img src="img/udstillinger/håndmalet_blomsterværk_2024.png" alt="" />
+            </div>
+            <div class="billede-tekst">
+              <h3><span>Blomsterværk</span></h3>
+              <h3><span>2024</span></h3>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="billede-tekst">
+              <h3><span>Setdesign ss24 christina</span></h3>
+              <h3><span>2023</span></h3>
+            </div>
+            <div class="image-box">
+              <img src="img/udstillinger/setdesign_ss24_christina_2023.png" alt="" />
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="image-box">
+              <img src="img/udstillinger/frb_centret_julen_2023.png" alt="" />
+            </div>
+            <div class="billede-tekst">
+              <h3><span>Frederiksberg centret</span></h3>
+              <h3><span>julen 2023</span></h3>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="billede-tekst">
+              <h3><span>Påfuglens udsmykning</span></h3>
+              <h3><span>2023</span></h3>
+            </div>
+            <div class="image-box">
+              <img src="img/udstillinger/udsmukning_i_påfuglen_2023.png" alt="" />
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="image-box">
+              <img src="img/udstillinger/udstilling_i_tivoli_herbarium_2023.png" alt="" />
+            </div>
+            <div class="billede-tekst">
+              <h3><span>Herbarium Tivoli</span></h3>
+              <h3><span>2023</span></h3>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="billede-tekst">
+              <h3><span>Rosenkanonen</span></h3>
+              <h3><span>2023</span></h3>
+            </div>
+            <div class="image-box">
+              <img src="img/udstillinger/rosenkanonen_2023.png" alt="" />
+            </div>
+          </article>
+        </div>
+      </div>
     </main>
-    <footer class="site-footer">
+    <footer class="site-footer fixed-footer">
       <div>
         <h3>Kontakt</h3>
         <p>Telefon: 26 19 09 16 <br />Mail: contact@signekejlbo.dk</p>

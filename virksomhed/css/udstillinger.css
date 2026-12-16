@@ -1,0 +1,161 @@
+/*img {
+  width: 100%;
+  height: auto;
+}*/
+
+@media (width > 600px) {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f4f2;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    overflow: hidden; /* Forhindrer lodret scroll på hele siden */
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    flex-direction: column;
+    min-height: 0; /* Vigtigt: Tillader indholdet indeni at scrolle uden at skubbe footeren ned */
+  }
+
+  .fixed-header {
+    flex-shrink: 0;
+  }
+  .fixed-footer {
+    flex-shrink: 0;
+  }
+
+  .gallery-wrapper {
+    position: relative;
+    width: 100%;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  /* Det brede mørkegrå/blå bånd på tværs */
+  .center-band {
+    position: absolute;
+    top: 28%;
+    left: 0;
+    width: 100%;
+    height: 36%;
+    background-color: #46535e;
+    z-index: 1;
+  }
+
+  /* Selve scroll-containeren */
+  .horizontal-scroll-container {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-rows: repeat(2, 1fr); /* To etager (øverst og nederst) */
+    grid-auto-flow: column; /* Nye elementer tilføjes sidelæns mod højre */
+    grid-auto-columns: 380px; /* Bredden på hver kolonne */
+    column-gap: 40px; /* Luft mellem kolonnerne */
+    row-gap: 20px;
+    width: 100%;
+    height: 100%;
+    padding: 40px 200px 40px 60px;
+    overflow-x: auto; /* Aktiverer sidelæns scroll */
+    overflow-y: hidden;
+  }
+
+  .project-card {
+    width: 380px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Tekst over og under billeder */
+  .billede-tekst {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    margin-bottom: 6px;
+  }
+
+  .image-box {
+    width: 100%;
+    overflow: hidden;
+    background-color: #ddd;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  }
+
+  .image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* 1. kort (Øverst til venstre) */
+  .project-card:nth-child(6n + 1) {
+    margin-left: 80px;
+    transform: translateY(0px);
+  }
+  .project-card:nth-child(6n + 1) .image-box {
+    height: 180px;
+  }
+
+  .project-card:first-child {
+    margin-left: 0;
+  }
+
+  /* 2. kort (Nederst til venstre - forskudt mod højre) */
+  .project-card:nth-child(6n + 2) {
+    margin-left: 100px;
+    transform: translateY(10px);
+  }
+  .project-card:nth-child(6n + 2) .image-box {
+    height: 210px;
+  }
+
+  /* 3. kort (Øverst i midten - skubbet lidt ned) */
+  .project-card:nth-child(6n + 3) {
+    margin-left: 60px;
+    transform: translateY(35px);
+  }
+  .project-card:nth-child(6n + 3) .image-box {
+    height: 160px;
+  }
+
+  /* 4. kort (Nederst i midten) */
+  .project-card:nth-child(6n + 4) {
+    margin-left: 90px;
+    transform: translateY(30px);
+  }
+  .project-card:nth-child(6n + 4) .image-box {
+    height: 190px;
+  }
+
+  /* 5. kort (Øverst til højre) */
+  .project-card:nth-child(6n + 5) {
+    margin-left: 50px;
+    transform: translateY(-10px);
+  }
+  .project-card:nth-child(6n + 5) .image-box {
+    height: 200px;
+  }
+
+  /* 6. kort (Nederst til højre) */
+  .project-card:nth-child(6n + 6) {
+    margin-left: 110px;
+    transform: translateY(15px);
+  }
+  .project-card:nth-child(6n + 6) .image-box {
+    height: 170px;
+  }
+}
