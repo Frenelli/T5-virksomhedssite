@@ -81,8 +81,8 @@ main {
   font-family: "Kanit", sans-serif;
 }
 
-.om-mig img {
-  width: 90%;
+.portraitbw {
+  width: 50%;
   height: auto;
   object-fit: cover;
 }
