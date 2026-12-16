@@ -1,0 +1,382 @@
+* { 
+
+margin: 0; 
+
+padding: 0; 
+
+box-sizing: border-box; 
+
+} 
+
+
+/* KONTAKTSEKTION */ 
+
+.kontakt-section { 
+
+min-height: 545px; 
+
+display: flex; 
+
+justify-content: center; 
+
+align-items: center; 
+
+padding: 35px 20px; 
+
+} 
+
+main {
+ p {
+    font-family: kanit, sans-serif;
+    font-size: 18px;
+    font-weight: 100;
+ }
+}
+
+.kontakt-boks { 
+
+width: 610px; 
+
+max-width: 100%; 
+
+border: 4px solid #b9cdbd; 
+
+border-radius: 17px; 
+
+padding: 24px 27px 27px; 
+
+} 
+
+ 
+
+.kontakt-boks h1 { 
+
+font-size: 27px; 
+
+font-weight: normal; 
+
+letter-spacing: 4px; 
+
+color: #b9cdbd; 
+
+margin-bottom: 20px; 
+
+} 
+
+ 
+
+.navne-felter { 
+
+display: flex; 
+
+gap: 8px; 
+
+} 
+
+ 
+
+.felt { 
+
+display: flex; 
+
+flex-direction: column; 
+
+flex: 1; 
+
+margin-bottom: 25px; 
+
+} 
+
+ 
+
+.felt label { 
+
+color: #b9cdbd; 
+
+letter-spacing: 1px; 
+
+margin-bottom: 3px; 
+
+} 
+
+ 
+
+.felt input, 
+
+.felt textarea { 
+
+width: 100%; 
+
+border: 1px solid #b9cdbd; 
+
+border-radius: 3px; 
+
+padding: 8px; 
+
+font-size: 15px; 
+
+background-color: white; 
+
+} 
+
+ 
+
+.felt textarea { 
+
+height: 125px; 
+
+resize: vertical; 
+
+} 
+
+ 
+
+button { 
+
+background-color: #eae9e3; 
+
+border: 2px solid #b9cdbd; 
+
+border-radius: 9px; 
+
+padding: 10px 37px; 
+
+color: #b9cdbd; 
+
+cursor: pointer; 
+
+} 
+
+ 
+
+button:hover { 
+
+transform: scale(1.1); 
+
+transition: transform 0.4s ease; 
+
+} 
+
+
+
+ 
+
+/* MOBILVERSION */ 
+
+@media (max-width: 700px) { 
+
+header { 
+
+flex-direction: column; 
+
+gap: 18px; 
+
+} 
+
+ 
+
+nav { 
+
+flex-wrap: wrap; 
+
+justify-content: center; 
+
+gap: 14px; 
+
+} 
+
+ 
+
+nav a { 
+
+font-size: 12px; 
+
+} 
+
+ 
+
+.kontakt-section { 
+
+padding: 25px 15px; 
+
+} 
+
+ 
+
+.kontakt-boks { 
+
+padding: 20px; 
+
+} 
+
+ 
+
+.kontakt-boks h1 { 
+
+font-size: 22px; 
+
+} 
+
+ 
+
+.navne-felter { 
+
+flex-direction: column; 
+
+gap: 0; 
+
+} 
+
+ 
+
+footer { 
+
+gap: 20px; 
+
+} 
+
+} 
+
+ 
+
+.popup { 
+
+display: none; 
+
+position: fixed; 
+
+top: 0; 
+
+left: 0; 
+
+width: 100%; 
+
+height: 100%; 
+
+background: rgba(0, 0, 0, 0.5); 
+
+justify-content: center; 
+
+align-items: center; 
+
+z-index: 1000; 
+
+} 
+
+ 
+
+.popup-content { 
+
+background: white; 
+
+padding: 40px; 
+
+border-radius: 15px; 
+
+text-align: center; 
+
+max-width: 400px; 
+
+} 
+
+ 
+
+/* KONTAKTSEKTION */ 
+
+.kontakt-section { 
+
+position: relative; 
+
+min-height: 620px; 
+
+display: flex; 
+
+justify-content: center; 
+
+align-items: center; 
+
+overflow: hidden; 
+
+} 
+
+ 
+
+/* VENSTRE BLOMST */ 
+
+.blomst-venstre { 
+
+position: absolute; 
+
+left: 0; 
+
+top: 50%; 
+
+transform: translateY(-35%); 
+
+width: 230px; 
+
+height: auto; 
+
+z-index: 1; 
+
+} 
+
+ 
+
+/* HØJRE BLOMST */ 
+
+.blomst-hoejre { 
+
+position: absolute; 
+
+right: 0; 
+
+top: 5%; 
+
+width: 220px; 
+
+height: auto; 
+
+z-index: 1; 
+
+} 
+
+ 
+
+/* KONTAKTFORMULAREN */ 
+
+.kontakt-boks { 
+
+position: relative; 
+
+z-index: 2; 
+
+} 
+
+ 
+
+/* MOBILVISNING */ 
+
+@media (max-width: 800px) { 
+
+.blomst-venstre, 
+
+.blomst-hoejre { 
+
+display: none; 
+
+} 
+
+ 
+
+.kontakt-boks { 
+
+width: 90%; 
+
+} 
+
+} 
+
+ 
+
+ 

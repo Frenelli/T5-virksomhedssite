@@ -29,10 +29,65 @@
         </nav>
       </div>
     </header>
-    <main>
-      <h1>OVERSKRIFT</h1>
+    <main class="kontakt-section">
+      <img src="img/pink-flower.png" class="blomst-venstre" alt="Blomst" />
+
+      <img src="img/purple-flower.png" class="blomst-hoejre" alt="Blomst" />
+
+      <div class="kontakt-boks" id="kontakt">
+        <h1>KONTAKT MIG</h1>
+
+        <form
+          onsubmit="
+            event.preventDefault();
+
+            showPopup();
+          "
+        >
+          <div class="navne-felter">
+            <div class="felt">
+              <label for="fornavn">Fornavn</label>
+
+              <input type="text" id="fornavn" />
+            </div>
+
+            <div class="felt">
+              <label for="efternavn">Efternavn</label>
+
+              <input type="text" id="efternavn" />
+            </div>
+          </div>
+
+          <div class="felt">
+            <label for="email">E-mail</label>
+
+            <input type="email" id="email" />
+          </div>
+
+          <div class="felt">
+            <label for="besked">Skriv din besked</label>
+
+            <textarea id="besked"></textarea>
+          </div>
+
+          <button type="submit">SEND</button>
+        </form>
+      </div>
+
+      <div id="popup" class="popup">
+        <div class="popup-content">
+          <h2>Tak for din besked!</h2>
+
+          <p>Jeg har modtaget din henvendelse.</p>
+
+          <p>Jeg vender tilbage hurtigst muligt.</p>
+
+          <button type="button" onclick="closePopup()">Luk</button>
+        </div>
+      </div>
     </main>
     <footer class="site-footer">
+      <img src="img/pink-flower.png" class="footer-flower pink-flower" alt="" />
       <div>
         <h3>Kontakt</h3>
         <p>Telefon: 26 19 09 16 <br />Mail: contact@signekejlbo.dk</p>
@@ -40,13 +95,25 @@
       <div>
         <h3>Adresse</h3>
         <p>Ny Carlsberg Vej 37, <br />1760 København, Danmark</p>
-        <p>© 2026 by Signe Kejlbo.</p>
       </div>
       <div>
         <h3>Sociale medier</h3>
         <p>Instagram</p>
         <p>Pinterest</p>
       </div>
+
+      <img src="img/purple-flower.png" class="footer-flower purple-flower" alt="" />
+      <p>© 2026 by Signe Kejlbo.</p>
     </footer>
+
+    <script>
+      function showPopup() {
+        document.getElementById("popup").style.display = "flex";
+      }
+
+      function closePopup() {
+        document.getElementById("popup").style.display = "none";
+      }
+    </script>
   </body>
 </html>
