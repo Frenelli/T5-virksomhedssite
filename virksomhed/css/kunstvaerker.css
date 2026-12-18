@@ -1,0 +1,115 @@
+.kunstvaerker {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+}
+
+/* KUNSTGALLERI */
+
+.kunst_galleri {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+    padding: 3.5rem 10%;
+    align-items: center;
+    background-color: var(--color-blue);
+
+    button {
+        padding: 0;
+        border: none;
+        background: none;
+        cursor: pointer;
+        transition: transform 0.3s ease-in-out;
+
+        &:hover {
+            transform: scale(1.05);
+        }
+    }
+
+    img {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        display: block;
+    }
+}
+
+/* KUNST POPOVER */
+
+#kunst_popover {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    padding: 0;
+    border: none;
+    background: transparent;
+    width: fit-content;
+    height: fit-content;
+    overflow: visible;
+
+    img {
+        display: block;
+        max-width: 85vw;
+        max-height: 85vh;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+    }
+
+    &::backdrop {
+        background-color: #000000CC;
+    }
+}
+
+.luk_knap {
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translate(50%, -50%);
+
+    border: none;
+    border-radius: 50%;
+    background-color: var(--color-cream);
+    color: var(--color-blue);
+
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+}
+
+/* MEDIA QUERIES - TABLET OG MOBIL */
+
+@media (max-width: 900px) {
+
+    .kunstvaerker {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 3rem 2rem;
+    }
+
+    .kunst_galleri {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 2rem;
+    }
+}
+
+/* MEDIA QUERIES - SMÅ MOBILSKÆRME */
+
+@media (max-width: 500px) {
+
+    .kunst_galleri {
+        gap: 1rem;
+        padding: 1rem;
+    }
+}
